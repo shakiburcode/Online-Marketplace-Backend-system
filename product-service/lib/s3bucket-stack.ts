@@ -9,6 +9,8 @@ import { RemovalPolicy } from "aws-cdk-lib";
 export class S3BucketStack extends Construct {
   public readonly bucket: Bucket;
 
+
+  
   constructor(scope: Construct, id: string) {
     super(scope, id);
 
