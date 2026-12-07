@@ -12,6 +12,7 @@ interface ServiceProps {
 }
 
 
+
 export class ServiceStack extends Construct {
   public readonly productService: NodejsFunction;
   public readonly categoryService: NodejsFunction;
