@@ -11,6 +11,7 @@ interface ApiGatewayStackProps {
 }
 
 
+
 interface ResourceType {
   name: string;
   methods: string[];
