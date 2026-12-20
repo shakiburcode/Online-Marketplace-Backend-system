@@ -24,9 +24,7 @@ The Online Marketplace Backend System is designed to power a dynamic online mark
 - **PostgreSQL**: Relational database for structured data storage.
 - **Docker**: Containerization platform for packaging and deploying applications.
 - **Serverless Framework**: Facilitates building and deploying serverless applications.
-- **JSON Web Tokens (JWT) and other npm packages**: Used for secure authentication and other functionalities.
-
-
+- **JSON Web Tokens (JWT) and other npm packages**: Used for secure authentication other functionalities.
 
 ## Error Handling
 
